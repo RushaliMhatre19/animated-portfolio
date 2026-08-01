@@ -21,7 +21,7 @@ A responsive and animated personal portfolio website built using HTML, CSS and J
 
 ## Live Demo
 
-Coming Soon
+https://rushalimhatre19.github.io/animated-portfolio/
 
 ## GitHub Repository
 
